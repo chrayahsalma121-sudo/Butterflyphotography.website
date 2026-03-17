@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos — Butterfly Photography</title>
+  <meta name="description" content="Découvrez Chrayah Salma, photographe et vidéaste professionnelle derrière Butterfly Photography." />
+  <meta property="og:title" content="À propos — Butterfly Photography" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .about-photo {
+      position: relative;
+    }
+    .about-photo figure {
+      position: relative;
+    }
+    .about-photo-main {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #1a1208, #0f0d08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6rem;
+    }
+    .about-photo figcaption {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      color: rgba(245,240,232,0.4);
+      text-align: center;
+      margin-top: 1rem;
+      font-style: italic;
+    }
+    .about-photo-accent {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 120px;
+      height: 120px;
+      border: 1px solid rgba(201,169,110,0.3);
+      z-index: -1;
+    }
+    .about-photo-accent2 {
+      position: absolute;
+      bottom: 20px;
+      left: -20px;
+      width: 80px;
+      height: 80px;
+      background: rgba(201,169,110,0.05);
+      border: 1px solid rgba(201,169,110,0.2);
+      z-index: -1;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .value-item {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border: 1px solid rgba(201,169,110,0.1);
+      transition: border-color 0.4s;
+    }
+    .value-item:hover { border-color: rgba(201,169,110,0.4); }
+    .value-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      color: var(--or);
+      opacity: 0.4;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .value-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--creme);
+      margin-bottom: 0.5rem;
+    }
+    .value-desc {
+      font-size: 0.82rem;
+      color: rgba(245,240,232,0.45);
+      line-height: 1.6;
+    }
+    .equipment-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .equip-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 1rem 1.5rem;
+      background: rgba(201,169,110,0.04);
+      border-left: 2px solid var(--or);
+      font-size: 0.85rem;
+      color: rgba(245,240,232,0.7);
+    }
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">Butter<span>fly</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Accueil</a></li>
+    <li><a href="about.html" class="active">À propos</a></li>
+    <li><a href="services.html">Services & Tarifs</a></li>
+    <li><a href="gallery.html">Galerie</a></li>
+    <li><a href="contact.html" class="nav-cta">Me contacter</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-header">
+  <p class="section-eyebrow">Mon histoire</p>
+  <h1 class="section-title" style="max-width:700px;margin:0 auto;">À <em>propos</em> de moi</h1>
+</div>
+
+<section>
+  <div class="about-grid">
+    <div class="about-photo reveal">
+      <figure>
+        <div class="about-photo-main">🦋</div>
+        <figcaption>Chrayah Salma — Photographe & Vidéaste</figcaption>
+        <div class="about-photo-accent"></div>
+        <div class="about-photo-accent2"></div>
+      </figure>
+    </div>
+    <div class="reveal">
+      <p class="section-eyebrow">Qui suis-je</p>
+      <h2 class="section-title">Chrayah <em>Salma</em></h2>
+      <div class="divider"></div>
+      <p class="section-text" style="margin-bottom:1.5rem;">Je suis Chrayah Salma, photographe et vidéaste passionnée, fondatrice de <strong style="color:var(--or)">Butterfly Photography</strong>. Comme un papillon qui capte chaque détail de la beauté du monde, je m'attache à immortaliser les instants précieux de votre vie.</p>
+      <p class="section-text" style="margin-bottom:1.5rem;">Mon approche est à la fois artistique et humaine : je prends le temps de comprendre votre vision, votre histoire, pour créer des images qui vous ressemblent vraiment.</p>
+      <p class="section-text" style="margin-bottom:2.5rem;">Spécialisée en portraits, mariages, événements et trailers cinématographiques, je mets mon expertise technique et ma sensibilité artistique au service de chaque projet, quelle que soit sa taille.</p>
+      <a href="contact.html" class="btn-primary">Travaillons ensemble</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#060606; text-align:center;">
+  <div class="reveal">
+    <p class="section-eyebrow">En chiffres</p>
+    <h2 class="section-title">Mon <em>expérience</em></h2>
+  </div>
+  <div class="values-grid reveal">
+    <div class="value-item">
+      <div class="value-num">5+</div>
+      <div class="value-label">Années d'expérience</div>
+      <div class="value-desc">Dans la photographie professionnelle et la vidéo</div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">200+</div>
+      <div class="value-label">Clients satisfaits</div>
+      <div class="value-desc">Particuliers, entreprises et événements couverts</div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">50+</div>
+      <div class="value-label">Mariages immortalisés</div>
+      <div class="value-desc">Des histoires d'amour racontées en images</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="reveal">
+    <p class="section-eyebrow">Mon équipement</p>
+    <h2 class="section-title">Du matériel <em>professionnel</em></h2>
+    <div class="divider"></div>
+    <p class="section-text">Pour garantir des résultats d'une qualité irréprochable, j'utilise un matériel professionnel de pointe.</p>
+  </div>
+  <div class="equipment-list reveal">
+    <div class="equip-item">📷 Appareil photo plein format</div>
+    <div class="equip-item">🎥 Caméra vidéo 4K</div>
+    <div class="equip-item">💡 Éclairage studio pro</div>
+    <div class="equip-item">🎚️ Stabilisateur DJI Ronin</div>
+    <div class="equip-item">🚁 Drone cinématographique</div>
+    <div class="equip-item">🎵 Micro directif pro</div>
+  </div>
+</section>
+
+<section style="background:#060606; text-align:center; padding: 6rem 4rem;">
+  <div class="reveal">
+    <p class="section-eyebrow">Ma philosophie</p>
+    <blockquote style="font-family:'Cormorant Garamond',serif; font-size:clamp(1.8rem,4vw,3rem); font-weight:300; font-style:italic; color:var(--creme); max-width:800px; margin:0 auto; line-height:1.4;">
+      "Chaque photo est une <span style="color:var(--or)">métamorphose</span> — transformer un moment éphémère en souvenir éternel."
+    </blockquote>
+    <p style="margin-top:1.5rem; color:rgba(245,240,232,0.4); font-size:0.85rem; letter-spacing:0.2em;">— Chrayah Salma</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="../index.html" class="footer-logo">Butterfly</a>
+      <p class="footer-tagline">Photographe & Vidéaste professionnelle basée au Maroc. Spécialisée en portraits, mariages, événements et trailers cinématographiques.</p>
+      <div class="footer-social">
+        <a href="#" title="Instagram">IG</a>
+        <a href="#" title="Facebook">FB</a>
+        <a href="#" title="WhatsApp">WA</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services & Tarifs</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Portrait & Lifestyle</a></li>
+        <li><a href="services.html">Mariage & Fiançailles</a></li>
+        <li><a href="services.html">Trailer Vidéo</a></li>
+        <li><a href="services.html">Événements</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact-info">
+        <p>Chrayah Salma</p>
+        <p><a href="tel:+212640999107">+212 640 999 107</a></p>
+        <p><a href="mailto:chrayahsalma121@gmail.com">chrayahsalma121@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Butterfly Photography — Chrayah Salma. Tous droits réservés.</p>
+    <div class="footer-legal">
+      <a href="#">Mentions légales</a>
+      <a href="#">Politique de confidentialité</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

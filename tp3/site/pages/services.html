@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services & Tarifs — Butterfly Photography</title>
+  <meta name="description" content="Découvrez les services et les tarifs de Butterfly Photography : portraits, mariages, trailers vidéo, événements." />
+  <meta property="og:title" content="Services & Tarifs — Butterfly Photography" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .services-detail {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    details {
+      border: 1px solid rgba(201,169,110,0.15);
+      margin-bottom: 1rem;
+      transition: border-color 0.3s;
+    }
+    details[open] {
+      border-color: rgba(201,169,110,0.5);
+    }
+    summary {
+      padding: 1.8rem 2rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: var(--creme);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary .summary-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    summary .price-preview {
+      font-size: 1rem;
+      color: var(--or);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+    }
+    summary .arrow {
+      width: 24px;
+      height: 24px;
+      border: 1px solid rgba(201,169,110,0.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: var(--or);
+      transition: transform 0.3s;
+    }
+    details[open] summary .arrow {
+      transform: rotate(180deg);
+    }
+    .details-content {
+      padding: 0 2rem 2rem;
+    }
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .details-text {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: rgba(245,240,232,0.6);
+      margin-bottom: 1rem;
+    }
+    .details-includes h4 {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--or);
+      margin-bottom: 1rem;
+    }
+    .details-includes ul {
+      list-style: none;
+    }
+    .details-includes ul li {
+      font-size: 0.87rem;
+      color: rgba(245,240,232,0.65);
+      padding: 0.4rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .details-includes ul li::before {
+      content: '—';
+      color: var(--or);
+      font-size: 0.7rem;
+    }
+
+    /* TABLEAU TARIFS */
+    .price-table-wrapper {
+      overflow-x: auto;
+      margin-top: 3rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead tr {
+      background: rgba(201,169,110,0.08);
+      border-bottom: 2px solid rgba(201,169,110,0.3);
+    }
+    th {
+      padding: 1.2rem 1.5rem;
+      text-align: left;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--or);
+      font-weight: 400;
+    }
+    td {
+      padding: 1.2rem 1.5rem;
+      color: rgba(245,240,232,0.7);
+      border-bottom: 1px solid rgba(201,169,110,0.08);
+      vertical-align: middle;
+    }
+    tr:hover td { background: rgba(201,169,110,0.03); }
+    .price-highlight {
+      color: var(--or);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.7rem;
+      border: 1px solid rgba(201,169,110,0.3);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      color: var(--or);
+      text-transform: uppercase;
+    }
+    .badge.popular {
+      background: var(--or);
+      color: var(--noir);
+    }
+    .colspan-header {
+      background: rgba(201,169,110,0.05);
+      text-align: center !important;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--creme) !important;
+      letter-spacing: 0.05em !important;
+      text-transform: none !important;
+      border-top: 1px solid rgba(201,169,110,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .details-grid { grid-template-columns: 1fr; }
+      summary { font-size: 1.2rem; padding: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">Butter<span>fly</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Accueil</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="services.html" class="active">Services & Tarifs</a></li>
+    <li><a href="gallery.html">Galerie</a></li>
+    <li><a href="contact.html" class="nav-cta">Me contacter</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-header">
+  <p class="section-eyebrow">Ce que je propose</p>
+  <h1 class="section-title" style="max-width:700px;margin:0 auto;">Services & <em>Tarifs</em></h1>
+  <p class="section-text" style="max-width:600px;margin:1.5rem auto 0;text-align:center;">Des prestations sur-mesure pour chaque moment de votre vie. Chaque devis est personnalisé selon vos besoins.</p>
+</div>
+
+<!-- DÉTAILS SERVICES -->
+<section>
+  <div class="services-detail">
+    <div class="reveal">
+      <p class="section-eyebrow">Mes prestations</p>
+      <h2 class="section-title">Explorez mes <em>services</em></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="reveal" style="margin-top:2rem;">
+
+      <details open>
+        <summary>
+          📸 Portrait & Lifestyle
+          <div class="summary-right">
+            <span class="price-preview">Dès 400 MAD</span>
+            <span class="arrow">▾</span>
+          </div>
+        </summary>
+        <div class="details-content">
+          <div class="details-grid">
+            <div>
+              <p class="details-text">Des séances photo personnalisées pour mettre en valeur votre personnalité. En studio ou en extérieur, je capture votre authenticité dans toute sa beauté.</p>
+              <p class="details-text">Idéal pour : book personnel, photo de profil professionnel, séance famille, grossesse.</p>
+            </div>
+            <div class="details-includes">
+              <h4>Ce qui est inclus</h4>
+              <ul>
+                <li>Consultation avant séance</li>
+                <li>Conseils tenue & styling</li>
+                <li>Retouches professionnelles</li>
+                <li>Galerie privée en ligne</li>
+                <li>Livraison sous 7 jours</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          💍 Mariage & Fiançailles
+          <div class="summary-right">
+            <span class="price-preview">Dès 2 500 MAD</span>
+            <span class="arrow">▾</span>
+          </div>
+        </summary>
+        <div class="details-content">
+          <div class="details-grid">
+            <div>
+              <p class="details-text">Votre mariage est l'un des jours les plus importants de votre vie. Je serai là pour capturer chaque émotion, chaque regard, chaque sourire — des préparatifs à la soirée.</p>
+              <p class="details-text">Disponible pour : fiançailles, henna, mariage civil, mariage traditionnel.</p>
+            </div>
+            <div class="details-includes">
+              <h4>Ce qui est inclus</h4>
+              <ul>
+                <li>Réunion de préparation</li>
+                <li>Couverture complète de la journée</li>
+                <li>500+ photos retouchées</li>
+                <li>Album photo numérique HD</li>
+                <li>Livraison sous 3 semaines</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          🎬 Trailer Vidéo
+          <div class="summary-right">
+            <span class="price-preview">Dès 1 800 MAD</span>
+            <span class="arrow">▾</span>
+          </div>
+        </summary>
+        <div class="details-content">
+          <div class="details-grid">
+            <div>
+              <p class="details-text">Des films courts et cinématographiques qui racontent votre histoire avec émotion. Parfait pour les mariages, les entreprises, ou tout projet créatif nécessitant un rendu professionnel.</p>
+              <p class="details-text">Formats disponibles : trailer mariage (2-4 min), clip événement (1-2 min), vidéo corporate (3-5 min).</p>
+            </div>
+            <div class="details-includes">
+              <h4>Ce qui est inclus</h4>
+              <ul>
+                <li>Tournage en 4K</li>
+                <li>Drone (selon formule)</li>
+                <li>Montage professionnel</li>
+                <li>Bande sonore licensiée</li>
+                <li>Livraison sous 2-4 semaines</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          🌟 Événements
+          <div class="summary-right">
+            <span class="price-preview">Dès 1 200 MAD</span>
+            <span class="arrow">▾</span>
+          </div>
+        </summary>
+        <div class="details-content">
+          <div class="details-grid">
+            <div>
+              <p class="details-text">Anniversaires, soirées d'entreprise, conférences, concerts, fêtes de fin d'année. Couverture photo et/ou vidéo complète de vos événements privés ou professionnels.</p>
+              <p class="details-text">Tarif calculé selon la durée et le type d'événement.</p>
+            </div>
+            <div class="details-includes">
+              <h4>Ce qui est inclus</h4>
+              <ul>
+                <li>Couverture selon durée choisie</li>
+                <li>Photos retouchées HD</li>
+                <li>Galerie en ligne sécurisée</li>
+                <li>Livraison express possible</li>
+                <li>Disponibilité week-end</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          🏢 Photo Produit & Commercial
+          <div class="summary-right">
+            <span class="price-preview">Sur devis</span>
+            <span class="arrow">▾</span>
+          </div>
+        </summary>
+        <div class="details-content">
+          <div class="details-grid">
+            <div>
+              <p class="details-text">Vous avez une marque, un produit, ou un service à mettre en valeur ? Des photos commerciales professionnelles pour vos supports marketing, réseaux sociaux et e-commerce.</p>
+            </div>
+            <div class="details-includes">
+              <h4>Ce qui est inclus</h4>
+              <ul>
+                <li>Briefing créatif</li>
+                <li>Studio ou lieu au choix</li>
+                <li>Retouches avancées</li>
+                <li>Droits d'utilisation inclus</li>
+                <li>Devis personnalisé</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- TABLEAU COMPARATIF -->
+<section style="background:#060606;">
+  <div class="reveal">
+    <p class="section-eyebrow">Tableau tarifaire</p>
+    <h2 class="section-title">Tous mes <em>tarifs</em></h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="price-table-wrapper reveal">
+    <table>
+      <thead>
+        <tr>
+          <th>Prestation</th>
+          <th>Durée</th>
+          <th>Livrable</th>
+          <th>Tarif</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="5" class="colspan-header">📸 Photographie</td>
+        </tr>
+        <tr>
+          <td>Portrait Essentiel</td>
+          <td>1h</td>
+          <td>20 photos retouchées</td>
+          <td class="price-highlight">400 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Portrait Premium</td>
+          <td>2h</td>
+          <td>50 photos + album numérique</td>
+          <td class="price-highlight">700 MAD</td>
+          <td><span class="badge popular">Populaire</span></td>
+        </tr>
+        <tr>
+          <td>Séance Famille</td>
+          <td>2h</td>
+          <td>60 photos retouchées</td>
+          <td class="price-highlight">900 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Séance Grossesse</td>
+          <td>1h30</td>
+          <td>40 photos + retouches artistiques</td>
+          <td class="price-highlight">600 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td colspan="5" class="colspan-header">💍 Mariage & Événements</td>
+        </tr>
+        <tr>
+          <td>Fiançailles</td>
+          <td>3h</td>
+          <td>100 photos retouchées</td>
+          <td class="price-highlight">1 500 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Mariage Essentiel</td>
+          <td>6h</td>
+          <td>300 photos + galerie en ligne</td>
+          <td class="price-highlight">2 500 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Mariage Premium</td>
+          <td>Journée complète</td>
+          <td>500+ photos + album numérique HD</td>
+          <td class="price-highlight">4 500 MAD</td>
+          <td><span class="badge popular">Recommandé</span></td>
+        </tr>
+        <tr>
+          <td>Anniversaire / Fête</td>
+          <td>3h</td>
+          <td>150 photos retouchées</td>
+          <td class="price-highlight">1 200 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td colspan="5" class="colspan-header">🎬 Vidéo & Trailers</td>
+        </tr>
+        <tr>
+          <td>Clip Court</td>
+          <td>Tournage 2h</td>
+          <td>Vidéo 1-2 min montée</td>
+          <td class="price-highlight">1 800 MAD</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Trailer Mariage</td>
+          <td>Journée tournage</td>
+          <td>Film 3-5 min + drone</td>
+          <td class="price-highlight">3 500 MAD</td>
+          <td><span class="badge popular">Populaire</span></td>
+        </tr>
+        <tr>
+          <td>Pack Photo + Vidéo</td>
+          <td>Journée complète</td>
+          <td>Photos HD + trailer cinématographique</td>
+          <td class="price-highlight">6 000 MAD</td>
+          <td><span class="badge">Best Value</span></td>
+        </tr>
+        <tr>
+          <td>Vidéo Corporate</td>
+          <td>Sur devis</td>
+          <td>Film 3-5 min professionnel</td>
+          <td class="price-highlight">Sur devis</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="margin-top:1.5rem; font-size:0.8rem; color:rgba(245,240,232,0.35); font-style:italic;">* Les tarifs sont indicatifs. Chaque projet fait l'objet d'un devis personnalisé selon vos besoins spécifiques. Frais de déplacement en sus pour les destinations hors Casablanca.</p>
+</section>
+
+<!-- CTA -->
+<section style="text-align:center;">
+  <div class="reveal">
+    <p class="section-eyebrow">Une question ?</p>
+    <h2 class="section-title" style="max-width:600px; margin:0 auto 1.5rem;">Demandez votre <em>devis</em> gratuit</h2>
+    <p class="section-text" style="margin:0 auto 2.5rem; text-align:center;">Chaque projet est unique. Contactez-moi pour discuter de vos besoins et recevoir une offre sur-mesure.</p>
+    <a href="contact.html" class="btn-primary">Demander un devis →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="../index.html" class="footer-logo">Butterfly</a>
+      <p class="footer-tagline">Photographe & Vidéaste professionnelle basée au Maroc. Spécialisée en portraits, mariages, événements et trailers cinématographiques.</p>
+      <div class="footer-social">
+        <a href="#" title="Instagram">IG</a>
+        <a href="#" title="Facebook">FB</a>
+        <a href="#" title="WhatsApp">WA</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services & Tarifs</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Portrait & Lifestyle</a></li>
+        <li><a href="services.html">Mariage & Fiançailles</a></li>
+        <li><a href="services.html">Trailer Vidéo</a></li>
+        <li><a href="services.html">Événements</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact-info">
+        <p>Chrayah Salma</p>
+        <p><a href="tel:+212640999107">+212 640 999 107</a></p>
+        <p><a href="mailto:chrayahsalma121@gmail.com">chrayahsalma121@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Butterfly Photography — Chrayah Salma. Tous droits réservés.</p>
+    <div class="footer-legal">
+      <a href="#">Mentions légales</a>
+      <a href="#">Politique de confidentialité</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
